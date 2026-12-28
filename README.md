@@ -117,4 +117,6 @@
 \* `quantum\_logic.sing` — троичные вентили и логика частиц
 
 
-
+> **Примечание / Note:** На текущем этапе (`Alpha 1.0`) у языка ещё формируется строгая формальная грамматика, поэтому в нестандартных конструкциях возможны нюансы парсинга, хотя в большинстве стандартных сценариев код выполняется стабильно.
+>
+> *At the current stage (`Alpha 1.0`), a strict formal grammar is still evolving, so minor parsing quirks may occur in edge cases, though standard code runs reliably.*
